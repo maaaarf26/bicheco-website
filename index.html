@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bible & Church</title>
+    <meta name="description" content="A sleek website celebrating the Bible and the Church: daily Scripture, iconic churches, and major liturgical events." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:wght@400;600;700&family=Inter:wght@400;600;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-inner">
+        <div class="brand">
+          <span class="brand-symbol" aria-hidden="true">✝</span>
+          <span class="brand-text">Bible & Church</span>
+        </div>
+        <nav class="nav">
+          <a href="#verses">Scripture</a>
+          <a href="#churches">Churches</a>
+          <a href="#commandments">Commandments</a>
+          <a href="#project">Poster Project</a>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero">
+        <div class="container hero-inner">
+          <h1>Light for the Journey</h1>
+          <p class="subtitle">“Your word is a lamp to my feet and a light to my path.” — Psalm 119:105</p>
+          <a class="cta" href="#verses">Read a Verse</a>
+        </div>
+        <div class="hero-overlay" aria-hidden="true"></div>
+      </section>
+
+      <section id="verses" class="section verses">
+        <div class="container">
+          <header class="section-header">
+            <h2>Random Bible Verse</h2>
+            <p>Receive encouragement from Scripture.</p>
+          </header>
+          <div class="verse-card" role="region" aria-live="polite">
+            <blockquote id="verseText">Click the button to receive a verse.</blockquote>
+            <div id="verseRef" class="verse-ref"></div>
+            <div class="verse-actions">
+              <button id="newVerseBtn" class="btn">New Verse</button>
+              <button id="copyVerseBtn" class="btn btn-ghost" aria-label="Copy verse to clipboard">Copy</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="churches" class="section churches">
+        <div class="container">
+          <header class="section-header">
+            <h2>Famous Churches Around the World</h2>
+            <p>Witness the beauty of sacred architecture.</p>
+          </header>
+          <div class="grid">
+            <article class="card">
+              <img loading="lazy" src="stpetersbasilica.jpg" alt="St. Peter's Basilica in Vatican City" />
+              <div class="card-body">
+                <h3>St. Peter's Basilica</h3>
+                <p>Vatican City — Renaissance grandeur, the heart of the Catholic Church, with Michelangelo's iconic dome.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img loading="lazy" src="notredame.jpg" alt="Notre-Dame Cathedral in Paris" />
+              <div class="card-body">
+                <h3>Notre-Dame de Paris</h3>
+                <p>Paris, France — Gothic masterpiece known for its flying buttresses, rose windows, and centuries of history.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img loading="lazy" src="Sagrada-Familia-interior.jpeg" alt="Sagrada Família in Barcelona" />
+              <div class="card-body">
+                <h3>Sagrada Família</h3>
+                <p>Barcelona, Spain — Antoni Gaudí's still-rising basilica, blending nature-inspired forms with Christian symbolism.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img loading="lazy" src="westminster-abbey.jpg" alt="Westminster Abbey in London" />
+              <div class="card-body">
+                <h3>Westminster Abbey</h3>
+                <p>London, UK — Coronation church of British monarchs, a living monument of faith and history.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img loading="lazy" src="carillon_bg.jpg" alt="Basilica of the National Shrine of the Immaculate Conception in Washington, D.C." />
+              <div class="card-body">
+                <h3>National Shrine of the Immaculate Conception</h3>
+                <p>Washington, D.C., USA — One of the largest churches in North America, adorned with luminous mosaics.</p>
+              </div>
+            </article>
+            <article class="card">
+              <img loading="lazy" src="brasilia.jpg" alt="Cathedral of Brasília in Brazil" />
+              <div class="card-body">
+                <h3>Cathedral of Brasília</h3>
+                <p>Brasília, Brazil — Modernist hyperboloid structure by Oscar Niemeyer, awash with light and color.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="commandments" class="section commandments">
+        <div class="container">
+          <header class="section-header">
+            <h2>The Ten Commandments</h2>
+            <p>God's fundamental laws for righteous living.</p>
+          </header>
+          <div class="commandments-grid">
+            <div class="commandment-card">
+              <div class="commandment-number">1</div>
+              <div class="commandment-content">
+                <h3>You shall have no other gods before me</h3>
+                <p>Worship only the one true God and put Him first in all things.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">2</div>
+              <div class="commandment-content">
+                <h3>You shall not make idols</h3>
+                <p>Do not worship images or false representations of God.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">3</div>
+              <div class="commandment-content">
+                <h3>You shall not take the Lord's name in vain</h3>
+                <p>Use God's name with reverence and respect, not carelessly or in cursing.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">4</div>
+              <div class="commandment-content">
+                <h3>Remember the Sabbath day</h3>
+                <p>Keep one day holy for rest and worship of God.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">5</div>
+              <div class="commandment-content">
+                <h3>Honor your father and mother</h3>
+                <p>Respect and care for your parents and those in authority.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">6</div>
+              <div class="commandment-content">
+                <h3>You shall not murder</h3>
+                <p>Respect the sanctity of human life and do not kill unjustly.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">7</div>
+              <div class="commandment-content">
+                <h3>You shall not commit adultery</h3>
+                <p>Remain faithful in marriage and maintain sexual purity.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">8</div>
+              <div class="commandment-content">
+                <h3>You shall not steal</h3>
+                <p>Respect others' property and do not take what is not yours.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">9</div>
+              <div class="commandment-content">
+                <h3>You shall not bear false witness</h3>
+                <p>Always tell the truth and do not lie about others.</p>
+              </div>
+            </div>
+            <div class="commandment-card">
+              <div class="commandment-number">10</div>
+              <div class="commandment-content">
+                <h3>You shall not covet</h3>
+                <p>Be content with what you have and do not envy others' possessions.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section symbols">
+        <div class="container">
+          <header class="section-header">
+            <h2>Sacred Symbols</h2>
+            <p>Meaningful symbols that represent our faith and Christian heritage.</p>
+          </header>
+          <div class="symbols-grid">
+            <div class="symbol-card">
+              <div class="symbol-icon">🐟</div>
+              <h3>Ichthys (Fish)</h3>
+              <p>The fish symbol represents Jesus Christ and was used by early Christians as a secret sign of faith during persecution.</p>
+            </div>
+            <div class="symbol-card">
+              <div class="symbol-icon">✝</div>
+              <h3>Cross</h3>
+              <p>The cross is the central symbol of Christianity, representing Christ's sacrifice and victory over death.</p>
+            </div>
+            <div class="symbol-card">
+              <div class="symbol-icon">🐑</div>
+              <h3>Lamb of God</h3>
+              <p>The lamb symbolizes Jesus as the sacrificial Lamb who takes away the sins of the world.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="project" class="section project">
+        <div class="container">
+          <header class="section-header">
+            <h2>Poster Project Guide Questions</h2>
+            <p>Our group's exploration of God's encounter within Filipino culture and values.</p>
+          </header>
+          <div class="project-content">
+            <div class="project-question">
+              <h3>How does your group visually represent the encounter with God in the context of Filipino Culture and values?</h3>
+              <p>We represented the encounter with God in our poster by showcasing all the commandments and appealing to the tradition of Filipino culture that has a deep respect for our elders. In our poster, in one section, the commandment of honoring your Father and Mother was represented.</p>
+            </div>
+            
+            <div class="project-question">
+              <h3>Which 10 Commandments did you choose to highlight and why are they especially meaningful for Filipino daily life?</h3>
+              <p>In our poster, we highlighted all of the 10 commandments of God. With the symbols of God being the center of the representation, indicating that no matter how many symbols or representations we have of God, He will always be at the center of all of us. We can see this importance in the daily life of Filipino people because we hold God very dear to our hearts.</p>
+            </div>
+            
+            <div class="project-question">
+              <h3>What Bible verses or prayers did you include and how do they help express your group's faith and understanding of God's guidance?</h3>
+              <p>For the Bible verses that the group chose, we chose <strong>Psalm 127:3-4</strong>, <strong>Ephesians 6:1-3</strong>, <strong>Ephesians 6:1-4</strong>, <strong>Philippians 2:3-4</strong>, and <strong>Matthew 25:40</strong>. These Bible verses mainly embody the respect, love, and care for families, parents, and neighbors. We chose these Bible verses because they are the closest connection we have with God as Filipinos. By loving our families, Elders, Parents, and Neighbors.</p>
+            </div>
+            
+            <div class="project-question" aria-labelledby="verses-title">
+              <h3 id="verses-title">Bible Verses Included</h3>
+              <div class="project-verses">
+                <p><strong>Psalm 127:3-4</strong> — “Behold, children are a heritage from the LORD, the fruit of the womb a reward. Like arrows in the hand of a warrior are the children of one's youth.”</p>
+                <p><strong>Ephesians 6:1-3</strong> — “Children, obey your parents in the Lord, for this is right. Honor your father and mother (this is the first commandment with a promise), that it may go well with you and that you may live long in the land.”</p>
+                <p><strong>Ephesians 6:1-4</strong> — “Children, obey your parents in the Lord, for this is right... Fathers, do not provoke your children to anger, but bring them up in the discipline and instruction of the Lord.”</p>
+                <p><strong>Philippians 2:3-4</strong> — “Do nothing from selfish ambition or conceit, but in humility count others more significant than yourselves. Let each of you look not only to his own interests, but also to the interests of others.”</p>
+                <p><strong>Matthew 25:40</strong> — “And the King will answer them, ‘Truly, I say to you, as you did it to one of the least of these my brothers, you did it to me.’”</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-inner">
+        <div class="brand small">
+          <span class="brand-symbol" aria-hidden="true">✝</span>
+          <span class="brand-text">Bible & Church</span>
+        </div>
+        <div class="footer-notes">
+          <span>&copy; <span id="year"></span> Bible & Church. Scripture quotations are for inspiration.</span>
+        </div>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+  </html>
